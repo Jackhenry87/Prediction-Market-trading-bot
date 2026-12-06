@@ -15,8 +15,8 @@ _Real outcomes from public settlement data — no order required. What this does
 
 ### Sample accounting
 
-- resting (maker bid not yet hit): 1
-- filled and still open: 0
+- resting (maker bid not yet hit): 0
+- filled and still open: 1
 - expired unfilled (never hit — correctly NOT scored): 200
 - unscored (closed before any open snapshot — capture gap): 4
 
