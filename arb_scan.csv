@@ -8495,3 +8495,9 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-10T19:58:22+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,129.0,1
 2026-12-10T19:58:22+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,88.1,0.0,100.0,11.9,13.51,101.5,0
 2026-12-10T19:58:22+00:00,KXGDPYEAR-27,US real GDP growth in 2027?,yes-maker,14,95.0,0.0,100.0,5.0,5.26,116.0,1
+2026-12-11T10:00:15+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,68.0,0.0,100.0,32.0,47.06,114.0,0
+2026-12-11T10:00:15+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,129.0,1
+2026-12-11T10:00:15+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,88.1,0.0,100.0,11.9,13.51,101.6,0
+2026-12-11T10:00:15+00:00,KXGDPYEAR-27,US real GDP growth in 2027?,yes-maker,14,95.0,0.0,100.0,5.0,5.26,116.0,1
+2026-12-11T10:00:15+00:00,KXVHAPRPOTUS-26DEC11,"Trump's VoteHub approval rating on Dec 11, 2026?",yes-maker,8,95.0,0.0,100.0,5.0,5.26,115.0,4
+2026-12-11T10:00:15+00:00,KXPCSAHOUSEVOTES-26SEP30,How many House votes for the Protect College Sports Act?,yes-maker,8,97.0,0.0,100.0,3.0,3.09,128.0,5
