@@ -8501,3 +8501,11 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-11T10:00:15+00:00,KXGDPYEAR-27,US real GDP growth in 2027?,yes-maker,14,95.0,0.0,100.0,5.0,5.26,116.0,1
 2026-12-11T10:00:15+00:00,KXVHAPRPOTUS-26DEC11,"Trump's VoteHub approval rating on Dec 11, 2026?",yes-maker,8,95.0,0.0,100.0,5.0,5.26,115.0,4
 2026-12-11T10:00:15+00:00,KXPCSAHOUSEVOTES-26SEP30,How many House votes for the Protect College Sports Act?,yes-maker,8,97.0,0.0,100.0,3.0,3.09,128.0,5
+2026-12-12T03:10:20+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,31.0,0.0,100.0,69.0,222.58,115.0,1
+2026-12-12T03:10:20+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,75.0,0.0,100.0,25.0,33.33,110.0,0
+2026-12-12T03:10:20+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,129.0,1
+2026-12-12T03:10:20+00:00,KXVHAPRPOTUS-26DEC18,"Trump's VoteHub approval rating on Dec 18, 2026?",yes-maker,8,82.0,0.0,100.0,18.0,21.95,126.0,0
+2026-12-12T03:10:20+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,89.8,0.0,100.0,10.2,11.36,105.5,0
+2026-12-12T03:10:20+00:00,KXGDPYEAR-30,US real GDP growth in 2030?,yes-maker,14,92.0,0.0,100.0,8.0,8.70,115.0,0
+2026-12-12T03:10:20+00:00,KXPCSAHOUSEVOTES-26SEP30,How many House votes for the Protect College Sports Act?,yes-maker,8,92.0,0.0,100.0,8.0,8.70,127.0,5
+2026-12-12T03:10:20+00:00,KXGDPYEAR-27,US real GDP growth in 2027?,yes-maker,14,97.0,0.0,100.0,3.0,3.09,123.0,0
