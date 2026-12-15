@@ -8532,3 +8532,10 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-14T10:54:52+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,88.7,0.0,100.0,11.3,12.74,103.7,0
 2026-12-14T10:54:52+00:00,KXGDPYEAR-30,US real GDP growth in 2030?,yes-maker,14,91.0,0.0,100.0,9.0,9.89,115.0,0
 2026-12-14T10:54:52+00:00,KXGDPYEAR-32,US real GDP growth in 2032?,yes-maker,14,99.0,0.0,100.0,1.0,1.01,116.0,0
+2026-12-15T08:12:10+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,74.0,0.0,100.0,26.0,35.14,110.0,0
+2026-12-15T08:12:10+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,82.0,0.0,100.0,18.0,21.95,129.0,1
+2026-12-15T08:12:10+00:00,KXPCSAHOUSEVOTES-26SEP30,How many House votes for the Protect College Sports Act?,yes-maker,8,82.0,0.0,100.0,18.0,21.95,128.0,4
+2026-12-15T08:12:10+00:00,KXVHAPRPOTUS-26DEC18,"Trump's VoteHub approval rating on Dec 18, 2026?",yes-maker,8,88.0,0.0,100.0,12.0,13.64,120.0,3
+2026-12-15T08:12:10+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,88.7,0.0,100.0,11.3,12.74,106.5,0
+2026-12-15T08:12:10+00:00,KXGDPYEAR-33,US real GDP growth in 2033?,yes-maker,14,92.0,0.0,100.0,8.0,8.70,130.0,0
+2026-12-15T08:12:10+00:00,KXGDPYEAR-30,US real GDP growth in 2030?,yes-maker,14,93.0,0.0,100.0,7.0,7.53,113.0,0
