@@ -8607,3 +8607,7 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-19T11:23:24+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,112.0,1
 2026-12-19T11:23:24+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,83.0,0.0,100.0,17.0,20.48,130.0,1
 2026-12-19T11:23:24+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.1,0.0,100.0,15.9,18.91,107.8,0
+2026-12-19T15:59:19+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,112.0,1
+2026-12-19T15:59:19+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,130.0,1
+2026-12-19T15:59:19+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.1,0.0,100.0,15.9,18.91,107.8,0
+2026-12-19T15:59:19+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,99.0,0.0,100.0,1.0,1.01,110.0,1
