@@ -8617,3 +8617,4 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-19T22:43:16+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,112.0,1
 2026-12-19T22:43:16+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,130.0,1
 2026-12-19T22:43:16+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.1,0.0,100.0,15.9,18.91,105.6,0
+2026-12-20T01:38:53+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,112.0,1
