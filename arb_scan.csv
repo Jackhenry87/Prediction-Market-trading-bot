@@ -8680,3 +8680,10 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-23T11:57:41+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,79.0,0.0,100.0,21.0,26.58,129.0,1
 2026-12-23T11:57:41+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.2,0.0,100.0,15.8,18.76,107.6,0
 2026-12-23T18:45:04+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,61.0,0.0,100.0,39.0,63.93,112.0,1
+2026-12-23T23:37:50+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,61.0,0.0,100.0,39.0,63.93,112.0,1
+2026-12-23T23:37:50+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,79.0,0.0,100.0,21.0,26.58,129.0,1
+2026-12-23T23:37:50+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.2,0.0,100.0,15.8,18.76,105.7,0
+2026-12-23T23:37:50+00:00,KXVHAPRPOTUS-26DEC25,"Trump's VoteHub approval rating on Dec 25, 2026?",yes-maker,8,87.0,0.0,100.0,13.0,14.94,111.0,0
+2026-12-23T23:37:50+00:00,KXHKBASE-27JAN27,HKMA Base Rate after the January Fed decision,yes-maker,5,91.0,0.0,100.0,9.0,9.89,116.0,1
+2026-12-23T23:37:50+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,96.0,0.0,100.0,4.0,4.17,112.0,0
+2026-12-23T23:37:50+00:00,KXGDPYEAR-26,US real GDP growth in 2026?,yes-maker,14,98.9,0.0,100.0,1.1,1.11,105.5,10
