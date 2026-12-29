@@ -8772,3 +8772,8 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-29T03:52:15+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,80.0,0.0,100.0,20.0,25.00,129.0,1
 2026-12-29T03:52:15+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.4,0.0,100.0,15.6,18.48,109.4,0
 2026-12-29T03:52:15+00:00,KXVHAPRPOTUS-27JAN01,"Trump's VoteHub approval rating on Jan 1, 2027?",yes-maker,8,95.0,0.0,100.0,5.0,5.26,125.0,0
+2026-12-29T11:56:44+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,111.0,1
+2026-12-29T11:56:44+00:00,KXGDPYEAR-28,US real GDP growth in 2028?,yes-maker,14,81.0,0.0,100.0,19.0,23.46,128.0,1
+2026-12-29T11:56:44+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,84.4,0.0,100.0,15.6,18.48,108.3,0
+2026-12-29T11:56:44+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,95.0,0.0,100.0,5.0,5.26,107.0,0
+2026-12-29T11:56:44+00:00,KXVHAPRPOTUS-27JAN01,"Trump's VoteHub approval rating on Jan 1, 2027?",yes-maker,8,96.0,0.0,100.0,4.0,4.17,120.0,0
