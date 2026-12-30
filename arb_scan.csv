@@ -8783,3 +8783,4 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2026-12-30T01:07:24+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,83.4,0.0,100.0,16.6,19.90,109.4,0
 2026-12-30T01:07:24+00:00,KXVHAPRPOTUS-27JAN01,"Trump's VoteHub approval rating on Jan 1, 2027?",yes-maker,8,95.0,0.0,100.0,5.0,5.26,114.00000000000001,0
 2026-12-30T01:07:24+00:00,KXHKBASE-27JAN27,HKMA Base Rate after the January Fed decision,yes-maker,5,99.0,0.0,100.0,1.0,1.01,107.0,1
+2026-12-30T08:13:04+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,111.0,1
