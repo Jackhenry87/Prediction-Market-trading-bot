@@ -8820,3 +8820,8 @@ scanned_at_utc,event_ticker,title,side,n_legs,cost_cents,fees_cents,payout_cents
 2027-01-02T08:01:43+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,86.4,0.0,100.0,13.6,15.74,104.8,0
 2027-01-02T08:01:43+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,96.0,0.0,100.0,4.0,4.17,109.0,0
 2027-01-02T08:01:43+00:00,KXHKBASE-27JAN27,HKMA Base Rate after the January Fed decision,yes-maker,5,97.0,0.0,100.0,3.0,3.09,110.0,1
+2027-01-02T15:37:21+00:00,KXGDPYEAR-36,US real GDP growth in 2036?,yes-maker,14,63.0,0.0,100.0,37.0,58.73,116.0,2
+2027-01-02T15:37:21+00:00,KXEOTRUMPTERM-29JAN20,How many executive orders will Trump sign in his second term?,yes-maker,12,86.3,0.0,100.0,13.7,15.87,105.3,0
+2027-01-02T15:37:21+00:00,KXGDPYEAR-32,US real GDP growth in 2032?,yes-maker,14,87.0,0.0,100.0,13.0,14.94,128.0,1
+2027-01-02T15:37:21+00:00,KXHKBASE-27JAN27,HKMA Base Rate after the January Fed decision,yes-maker,5,98.0,0.0,100.0,2.0,2.04,114.0,1
+2027-01-02T15:37:21+00:00,KXUSCORNYIELD-27JAN12,US corn yield in the January 2027 USDA report,yes-maker,3,99.0,0.0,100.0,1.0,1.01,109.0,0
